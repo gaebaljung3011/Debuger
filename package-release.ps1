@@ -12,7 +12,7 @@ try {
     $vsix="$base/debugger-companion-$version.vsix"
     New-Item -ItemType Directory "$stage/licenses" | Out-Null
     Copy-Item $app "$stage/win-x64" -Recurse -Exclude '*.pdb'
-    Copy-Item $vsix,docs/USER_GUIDE.md,docs/RELEASE.md $stage
+    Copy-Item LICENSE,$vsix,docs/USER_GUIDE.md,docs/RELEASE.md $stage
     Copy-Item docs/USER_GUIDE.md "$stage/시작하기.txt"
     $pkgs=".home/packages"
     $core="$pkgs/microsoft.netcore.app.runtime.win-x64/$runtime"

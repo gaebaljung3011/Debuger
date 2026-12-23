@@ -33,10 +33,18 @@ ZIP에 들어 있는 VS Code 확장 `debugger-companion-1.1.0.vsix`를 설치한
 
 ---
 
-개발중 EP.01 · 이 저장소는 Windows 배포본과 사용 안내를 제공합니다. 앱과 확장에 포함된 라이선스 및 고지는 ZIP의 `licenses` 폴더와 `RELEASE.md`에서 확인할 수 있습니다.
+개발중 EP.01 · 이 저장소는 Windows 배포본과 사용 안내를 제공합니다. 아래에서 소스 코드와 개발 자료도 확인할 수 있습니다.
 
 ## 개발 자료
 
 [소스 빌드 및 테스트](docs/DEVELOPMENT.md) · [구조](docs/ARCHITECTURE.md) · [검증 기록](docs/TESTING.md) · [알려진 문제](docs/KNOWN_ISSUES.md)
 
 [앱과 VS Code 확장 v1.1.0](https://github.com/gaebaljung3011/Debuger/releases/tag/v1.1.0)
+
+## 라이선스
+
+Copyright (c) 2026 개발중 (gaebaljung)
+
+까망이의 앱, VS Code 확장, 문서 및 직접 제작한 리소스에는 [MIT 라이선스](LICENSE)를 적용합니다. 자유롭게 사용하고 수정하거나 상업적으로 배포할 수 있습니다. 복사본이나 상당 부분을 배포할 때는 저작권 표시와 라이선스 전문을 함께 포함해 주세요.
+
+기존 v1.1.0 배포본에도 같은 조건이 적용됩니다. 재배포할 때는 [LICENSE](LICENSE)를 함께 제공해 주세요. .NET 런타임 등 제3자 구성 요소는 ZIP의 `licenses` 폴더에 있는 각 라이선스를 따릅니다.
