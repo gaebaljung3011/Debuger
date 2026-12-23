@@ -35,3 +35,8 @@ ZIP에 들어 있는 VS Code 확장 `debugger-companion-1.1.0.vsix`를 설치한
 
 개발중 EP.01 · 이 저장소는 Windows 배포본과 사용 안내를 제공합니다. 앱과 확장에 포함된 라이선스 및 고지는 ZIP의 `licenses` 폴더와 `RELEASE.md`에서 확인할 수 있습니다.
 
+## 개발 자료
+
+[소스 빌드 및 테스트](docs/DEVELOPMENT.md) · [구조](docs/ARCHITECTURE.md) · [검증 기록](docs/TESTING.md) · [알려진 문제](docs/KNOWN_ISSUES.md)
+
+[앱과 VS Code 확장 v1.1.0](https://github.com/gaebaljung3011/Debuger/releases/tag/v1.1.0)
